@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "brand": "TAVANA-Lab",
+  "logo_version": "1.1",
+  "releases": [
+    {
+      "id": "TR-001",
+      "version": "0.1",
+      "status": "pilot",
+      "evidence": "E2",
+      "title_en": "Granite Knowledge Acquisition Pilot",
+      "title_fa": "مطالعه مقدماتی یادگیری دانش Granite",
+      "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot",
+      "revision": "989d1af35187cb7f4c0bdb556022512312f8f214",
+      "report_en": "https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot/blob/989d1af35187cb7f4c0bdb556022512312f8f214/TR-001-EN.md",
+      "report_fa": "https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot/blob/989d1af35187cb7f4c0bdb556022512312f8f214/TR-001-FA.md",
+      "license_status": "not-granted",
+      "github": "https://github.com/TAVANA-Lab/research/tree/31b2fb69b5086edaa83ba4e91c5b1e112f2ec3c0/TR-001/v0.1",
+      "doi": null
+    }
+  ]
+}
