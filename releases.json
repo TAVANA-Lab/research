@@ -18,7 +18,9 @@
       "github": "https://github.com/TAVANA-Lab/research/tree/31b2fb69b5086edaa83ba4e91c5b1e112f2ec3c0/TR-001/v0.1",
       "doi": null,
       "summary_en": "Actual CPU-only factual adaptation observations; exploratory technical note, not peer-reviewed or independently replicated.",
-      "summary_fa": "داده‌های اجرای واقعی یادگیری هدفمند دانش روی CPU؛ گزارش فنی مقدماتی، بدون داوری همتا و تکرار مستقل."
+      "summary_fa": "داده‌های اجرای واقعی یادگیری هدفمند دانش روی CPU؛ گزارش فنی مقدماتی، بدون داوری همتا و تکرار مستقل.",
+      "github_release": "https://github.com/TAVANA-Lab/research/releases/tag/tr-001-v0.1",
+      "bundle_sha256": "7fb4b1432639abd74dd2e380d7db25c577ab863fe432a057cc1109b7032eaf50"
     }
   ]
 }
