@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this research artifact."
+title: "TAVANA TR-001: Granite Knowledge Acquisition Pilot"
+type: dataset
+version: "0.1"
+date-released: "2026-12-16"
+url: "https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot/tree/989d1af35187cb7f4c0bdb556022512312f8f214"
+authors:
+  - name: "TAVANA AI Research"
