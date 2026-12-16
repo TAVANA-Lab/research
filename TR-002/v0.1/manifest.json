@@ -1,0 +1,47 @@
+{
+  "artifacts": [
+    {
+      "path": "data/observations.jsonl",
+      "sha256": "08261b18e8bfa8f9f0b29e15ee95c9ef02f2ea58b04f4b02beaff5f9b4f650c9"
+    },
+    {
+      "path": "protocol.json",
+      "sha256": "84e5eee039be4b6e8d3bc82b41c5931b1286e81279fad3838dd965f3c7c1e2cf"
+    },
+    {
+      "path": "report-en.md",
+      "sha256": "d255778075631d05443a8af145f9f0493679201bec930fbe6a52b7b2ae90ab24"
+    },
+    {
+      "path": "report-fa.md",
+      "sha256": "e50facbd86727c490e679f15efd83e7ed3f47a82c1e0a91848f647683f2a3bec"
+    }
+  ],
+  "authors": [
+    {
+      "name": "TAVANA AI Research"
+    }
+  ],
+  "citation_type": "dataset",
+  "date": "2026-12-17",
+  "document_pairs": [
+    "report"
+  ],
+  "evidence": "E1",
+  "id": "TR-002",
+  "license_status": "not-granted",
+  "limitations_en": "Tiny random fixtures, different protocols, no independent replication, no real-model or throughput qualification; raw logs not included.",
+  "limitations_fa": "نمونه‌های تصادفی کوچک، پروتکل‌های متفاوت، فاقد تکرار مستقل و احراز صلاحیت مدل واقعی یا سرعت؛ لاگ‌های خام در بسته نیستند.",
+  "rights_review": "PASS",
+  "schema_version": 1,
+  "scientific_review": "PASS",
+  "source_revision": "1539010dc08d4551c48cb59d4805a7ee536575a1",
+  "status": "technical-report",
+  "summary_en": "Actual synthetic CPU fixture qualification: PyTorch full, LoRA and NF4 LoRA passed; QVAC trained and resumed but failed equivalence. E1, not a matched performance comparison.",
+  "summary_fa": "آزمون واقعی نمونه مصنوعی CPU: روش‌های Full، LoRA و NF4 LoRA در PyTorch موفق بودند؛ QVAC آموزش و بازیابی داشت ولی هم‌ارزی بازیابی احراز نشد. سطح E1، نه مقایسه هم‌شرایط کارایی.",
+  "title_en": "Bounded CPU training runtime qualification: PyTorch and QVAC",
+  "title_fa": "احراز صلاحیت محدود موتورهای آموزش روی CPU: PyTorch و QVAC",
+  "translation_review": "PASS",
+  "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-002-cpu-training-runtime-qualification-v0.1",
+  "version": "0.1"
+}
