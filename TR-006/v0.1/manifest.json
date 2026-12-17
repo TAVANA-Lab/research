@@ -1,0 +1,48 @@
+{
+  "artifacts": [
+    {
+      "path": "data/observations.jsonl",
+      "sha256": "d554bd1484d5713a8e964a333e84713fead7d99dff4b21745eb493115ad956f1"
+    },
+    {
+      "path": "protocol.json",
+      "sha256": "cbebf9d7752f04b4648595d9a7b845b5cce3f9cab0bccfe19ad29b5a1260a461"
+    },
+    {
+      "path": "report-en.md",
+      "sha256": "99b12f933c2e469bf69c18d33d810f1a5567bacce77c7a6cabb0ff6d577af767"
+    },
+    {
+      "path": "report-fa.md",
+      "sha256": "d2b7e99fc48ab7d5887cf45f8ec830c6c16caf09251bae540b55630814c32e12"
+    }
+  ],
+  "authors": [
+    {
+      "name": "TAVANA AI Research"
+    }
+  ],
+  "citation_type": "dataset",
+  "date": "2026-12-17",
+  "document_pairs": [
+    "report"
+  ],
+  "evidence": "E1",
+  "id": "TR-006",
+  "license_status": "not-granted",
+  "limitations_en": "E1 development screening; no sealed promotion test, independent repetition or matched artifact/runtime comparison beyond the stated lanes. Historical CPU SKU, RAM, exact thread count, runtime version and immutable model digests were not established in the selected records. Decode rate is arithmetic mean of per-request eval_count/(eval_duration/1e9) where both values exist; it excludes prefill and loading. Full request latency is measured around HTTP request; control median and recorded p95 use the original evaluator's percentile convention on successful calls. Max load is recorded, not a standardized cold-start benchmark. Effective end-to-end tokens/s, TTFT and per-language throughput are not available in these aggregates; direct-lane latency not recovered from selected reports. No raw cases, weights, or private logs distributed. No cross-lane winner score. Zero direct-contract scores with 96 invalid results indicate protocol incompatibility, not zero semantic ability.",
+  "limitations_fa": "شواهد E1 توسعه؛ بدون آزمون پذیرش مهروموم‌شده، تکرار مستقل یا مقایسه هم‌شرایط مصنوعات و محیط اجرا فراتر از مسیرهای مشخص. مدل دقیق CPU، RAM، تعداد رشته، نسخه موتور و هش تغییرناپذیر مدل‌ها در رکوردهای منتخب احراز نشده‌اند. نرخ تولید، میانگین حسابی eval_count تقسیم بر eval_duration بر حسب ثانیه در درخواست‌های دارای هر دو مقدار است؛ پیش‌پردازش و بارگذاری را شامل نمی‌شود. زمان کل درخواست پیرامون HTTP اندازه‌گیری شده است؛ میانه و p95 کنترل طبق روش محاسبه اصلی روی درخواست‌های موفق هستند. بیشینه زمان بارگذاری مشاهده ثبت‌شده است نه بنچمارک استاندارد شروع سرد. نرخ مؤثر انتها‌به‌انتها، TTFT و سرعت تفکیکی زبان در این خلاصه‌ها در دسترس نیستند؛ زمان پاسخ مسیر مستقیم نیز از گزارش‌های منتخب استخراج نشده است. موارد خام، وزن یا لاگ خصوصی توزیع نمی‌شوند. رتبه‌بندی ترکیبی میان مسیرها نداریم. امتیاز صفر با ۹۶ خروجی نامعتبر به معنی ناسازگاری قرارداد است نه فقدان توانایی معنایی.",
+  "review_scope": "Agent desk review of exact pinned first-party aggregates and paired reports; owner review required, no independent expert validation.",
+  "rights_review": "PASS",
+  "schema_version": 1,
+  "scientific_review": "PASS",
+  "source_revision": "c1da0bb7d160f2c8a5019dd013c7575eac5adffa",
+  "status": "technical-report",
+  "summary_en": "LFM2.5-350M Q4_K_M recorded 118.77 decode tokens/s on the 72-item control workload (median full response 0.339 s, 30/72 correct), and 131.47 tokens/s on the separate 96-item direct workload (34/96 correct). Faster decode does not imply better quality or effective response throughput. No model selected.",
+  "summary_fa": "LFM2.5-350M Q4_K_M در آزمون کنترل ۷۲‌موردی، ۱۱۸٫۷۷ توکن تولیدی بر ثانیه (میانه کل پاسخ ۰٫۳۳۹ ثانیه، ۳۰ پاسخ درست از ۷۲) و در آزمون مستقیم جداگانه ۹۶‌موردی، ۱۳۱٫۴۷ توکن بر ثانیه (۳۴ پاسخ درست از ۹۶) ثبت کرد. سرعت تولید بالاتر به معنی کیفیت یا سرعت مؤثر پاسخ بالاتر نیست. هیچ مدل انتخاب نشده است.",
+  "title_en": "CPU response performance and capability screening",
+  "title_fa": "سرعت پاسخ‌گویی CPU و غربالگری قابلیت مدل‌ها",
+  "translation_review": "PASS",
+  "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-006-cpu-response-performance-v0.1",
+  "version": "0.1"
+}
