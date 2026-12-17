@@ -100,6 +100,26 @@
       "title_fa": "خاتمه پژوهش تطبیق دوزبانه Granite H-1B",
       "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-005-granite-h1b-bilingual-adaptation-closeout-v0.1",
       "version": "0.1"
+    },
+    {
+      "bundle_scope": "documentation",
+      "bundle_sha256": "62b4f62a7b1597170b6b9da491e8b9c579c62d712fc799937f46d0d9bc3ced6d",
+      "doi": null,
+      "evidence": "E1",
+      "github": "https://github.com/TAVANA-Lab/research/tree/e0e576fec7de240cd6ccc51e7a69a5df342ca9ca/TR-006/v0.1",
+      "github_release": "https://github.com/TAVANA-Lab/research/releases/tag/tr-006-v0.1",
+      "id": "TR-006",
+      "license_status": "not-granted",
+      "report_en": "https://huggingface.co/datasets/TAVANA-Lab/TR-006-cpu-response-performance-v0.1/blob/8fd00a988330a45937fbe44a423cceceb51e2399/report-en.md",
+      "report_fa": "https://huggingface.co/datasets/TAVANA-Lab/TR-006-cpu-response-performance-v0.1/blob/8fd00a988330a45937fbe44a423cceceb51e2399/report-fa.md",
+      "revision": "8fd00a988330a45937fbe44a423cceceb51e2399",
+      "status": "technical-report",
+      "summary_en": "LFM2.5-350M Q4_K_M recorded 118.77 decode tokens/s on the 72-item control workload (median full response 0.339 s, 30/72 correct), and 131.47 tokens/s on the separate 96-item direct workload (34/96 correct). Faster decode does not imply better quality or effective response throughput. No model selected.",
+      "summary_fa": "LFM2.5-350M Q4_K_M در آزمون کنترل ۷۲‌موردی، ۱۱۸٫۷۷ توکن تولیدی بر ثانیه (میانه کل پاسخ ۰٫۳۳۹ ثانیه، ۳۰ پاسخ درست از ۷۲) و در آزمون مستقیم جداگانه ۹۶‌موردی، ۱۳۱٫۴۷ توکن بر ثانیه (۳۴ پاسخ درست از ۹۶) ثبت کرد. سرعت تولید بالاتر به معنی کیفیت یا سرعت مؤثر پاسخ بالاتر نیست. هیچ مدل انتخاب نشده است.",
+      "title_en": "CPU response performance and capability screening",
+      "title_fa": "سرعت پاسخ‌گویی CPU و غربالگری قابلیت مدل‌ها",
+      "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-006-cpu-response-performance-v0.1",
+      "version": "0.1"
     }
   ],
   "schema_version": 1
