@@ -141,6 +141,27 @@
       "title_fa": "اثر پیکربندی استنتاج CPU: تحلیل گذشته‌نگر شواهد آزمون توکن ثابت",
       "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-007-cpu-inference-configuration-retrospective-v0.1",
       "version": "0.1"
+    },
+    {
+      "bundle_scope": "documentation",
+      "bundle_sha256": "ec4fd81b9ad97d33934fea4c5b8e64e433ee15615c1855d1740bdd4e06d36456",
+      "doi": null,
+      "evidence": "E1",
+      "github": "https://github.com/TAVANA-Lab/research/tree/052fd8ee114c03b5ac44d1524d0792511d09ad97/TR-008/v0.1",
+      "github_release": "https://github.com/TAVANA-Lab/research/releases/tag/tr-008-v0.1",
+      "id": "TR-008",
+      "license_status": "not-granted",
+      "report_en": "https://huggingface.co/datasets/TAVANA-Lab/TR-008-cpu-cache-numa-retrospective-v0.1/blob/8df4796c70c07990850b6da51f61a1c16531a40d/report-en.md",
+      "report_fa": "https://huggingface.co/datasets/TAVANA-Lab/TR-008-cpu-cache-numa-retrospective-v0.1/blob/8df4796c70c07990850b6da51f61a1c16531a40d/report-fa.md",
+      "revision": "8df4796c70c07990850b6da51f61a1c16531a40d",
+      "scientific_contract": "tavana-retrospective/v1",
+      "status": "technical-report",
+      "summary_en": "33 historical observations including six warmups. Three cache pairs had identical recorded output hashes and median paired wall-time reduction 68.20%; none of five alternative NUMA configurations displaced the reference under the recorded criterion. No independent reproduction.",
+      "summary_fa": "۳۳ مشاهده تاریخی شامل شش گرم‌سازی. هش خروجی هر سه زوج Cache یکسان و میانه کاهش زوجی زمان پاسخ ۶۸٫۲۰ درصد بود؛ هیچ پیکربندی جایگزین NUMA طبق معیار ثبت‌شده جایگزین خط مبنا نشد. بازتولید مستقل انجام نشده است.",
+      "title_en": "CPU inference cache and NUMA: retrospective paired and configuration evidence",
+      "title_fa": "اثر Cache و NUMA بر استنتاج CPU: تحلیل گذشته‌نگر شواهد زوجی و پیکربندی",
+      "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-008-cpu-cache-numa-retrospective-v0.1",
+      "version": "0.1"
     }
   ],
   "schema_version": 1
