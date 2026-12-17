@@ -80,6 +80,26 @@
       "title_fa": "ارزیابی تشخیصی دوزبانه MiniCPM و LFM",
       "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-004-minicpm-lfm-bilingual-diagnostic-v0.1",
       "version": "0.1"
+    },
+    {
+      "bundle_scope": "documentation",
+      "bundle_sha256": "d7e2587bcf89150d2acf79944b3a674b68125397d12585390c1194853ecbe5a7",
+      "doi": null,
+      "evidence": "E2",
+      "github": "https://github.com/TAVANA-Lab/research/tree/99308ac298c124579dd1a63c4f0c86072b1e6d14/TR-005/v0.1",
+      "github_release": "https://github.com/TAVANA-Lab/research/releases/tag/tr-005-v0.1",
+      "id": "TR-005",
+      "license_status": "not-granted",
+      "report_en": "https://huggingface.co/datasets/TAVANA-Lab/TR-005-granite-h1b-bilingual-adaptation-closeout-v0.1/blob/99715f7bdb2f8bb376c63eacc575ebd8a509057e/report-en.md",
+      "report_fa": "https://huggingface.co/datasets/TAVANA-Lab/TR-005-granite-h1b-bilingual-adaptation-closeout-v0.1/blob/99715f7bdb2f8bb376c63eacc575ebd8a509057e/report-fa.md",
+      "revision": "99715f7bdb2f8bb376c63eacc575ebd8a509057e",
+      "status": "technical-report",
+      "summary_en": "No candidate was admitted for release. Cycle2 had the highest Persian and English diagnostic score among the trained H-1B variants in this closeout, but did not meet bilingual mastery. CLO and SFT show language-direction trade-offs; no promotion is justified.",
+      "summary_fa": "هیچ نامزدی مجوز انتشار مدل نگرفت. Cycle2 میان نسخه‌های آموزش‌دیده H-1B این خاتمه بالاترین امتیاز تشخیصی فارسی و انگلیسی را داشت، ولی به تسلط دوزبانه نرسید. CLO و SFT دارای مصالحه در جهت‌های زبانی‌اند؛ ارتقای مدل توجیه نشده است.",
+      "title_en": "Granite H-1B bilingual adaptation closeout",
+      "title_fa": "خاتمه پژوهش تطبیق دوزبانه Granite H-1B",
+      "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-005-granite-h1b-bilingual-adaptation-closeout-v0.1",
+      "version": "0.1"
     }
   ],
   "schema_version": 1
