@@ -1,0 +1,48 @@
+{
+  "artifacts": [
+    {
+      "path": "data/observations.jsonl",
+      "sha256": "7ccc423649c3523004b8c9e7ba57ce29ec726cd66313738e9c9e1beb6adcfed6"
+    },
+    {
+      "path": "protocol.json",
+      "sha256": "df923ddbddc80a52f877c339062a20d0b0ce819c2698539b4a8a8181ccb13d78"
+    },
+    {
+      "path": "report-en.md",
+      "sha256": "cca29b4f7cb0c0531404eff8774311202972ccb339260e02c4f571e93f858785"
+    },
+    {
+      "path": "report-fa.md",
+      "sha256": "94bc8721c0da558155747cca5438fce0d9ca3e3ed7afb748f36272f3dce9e70a"
+    }
+  ],
+  "authors": [
+    {
+      "name": "TAVANA AI Research"
+    }
+  ],
+  "citation_type": "dataset",
+  "date": "2026-12-17",
+  "document_pairs": [
+    "report"
+  ],
+  "evidence": "E2",
+  "id": "TR-005",
+  "license_status": "not-granted",
+  "limitations_en": "E2 local controlled pilot, one reviewer, repeated development panels, small per-task samples, ambiguous publisher labels and subjective partial credit. Score agreement is not independent review. The fresh reserve was not run. Earlier external-source verification claims are expressly unverified per erratum; this report makes no external paper-specific claims. No raw answers, data or model weights distributed. Hardware and full runtime configuration are not established by the closeout record alone.",
+  "limitations_fa": "مطالعه مقدماتی محلی E2 با یک بازبین، مجموعه‌های توسعه تکرارشده، نمونه کوچک در هر وظیفه، برچسب مبهم ناشر و قضاوت ذهنی نمره جزئی. توافق امتیازها بازبینی مستقل نیست. مجموعه ذخیره تازه اجرا نشد. ادعاهای قبلی درباره بررسی منابع بیرونی طبق اصلاحیه احراز نشده‌اند؛ این گزارش هیچ ادعای عددی یا اختصاصی درباره مقاله بیرونی ندارد. پاسخ خام، داده یا وزن مدل توزیع نمی‌شود. سخت‌افزار و پیکربندی کامل اجرا فقط از سند خاتمه احراز نمی‌شوند.",
+  "review_scope": "Agent desk review of exact pinned first-party aggregates and paired reports; owner review required, no independent expert validation.",
+  "rights_review": "PASS",
+  "schema_version": 1,
+  "scientific_review": "PASS",
+  "source_revision": "dfabb183fdc83b1eb5c49f1d10c374ea503c7bb2",
+  "status": "technical-report",
+  "summary_en": "No candidate was admitted for release. Cycle2 had the highest Persian and English diagnostic score among the trained H-1B variants in this closeout, but did not meet bilingual mastery. CLO and SFT show language-direction trade-offs; no promotion is justified.",
+  "summary_fa": "هیچ نامزدی مجوز انتشار مدل نگرفت. Cycle2 میان نسخه‌های آموزش‌دیده H-1B این خاتمه بالاترین امتیاز تشخیصی فارسی و انگلیسی را داشت، ولی به تسلط دوزبانه نرسید. CLO و SFT دارای مصالحه در جهت‌های زبانی‌اند؛ ارتقای مدل توجیه نشده است.",
+  "title_en": "Granite H-1B bilingual adaptation closeout",
+  "title_fa": "خاتمه پژوهش تطبیق دوزبانه Granite H-1B",
+  "translation_review": "PASS",
+  "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-005-granite-h1b-bilingual-adaptation-closeout-v0.1",
+  "version": "0.1"
+}

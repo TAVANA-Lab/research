@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this research artifact."
+title: "Granite H-1B bilingual adaptation closeout"
+type: dataset
+version: "0.1"
+date-released: "2026-12-17"
+url: "https://huggingface.co/datasets/TAVANA-Lab/TR-005-granite-h1b-bilingual-adaptation-closeout-v0.1"
+authors:
+  - name: "TAVANA AI Research"
