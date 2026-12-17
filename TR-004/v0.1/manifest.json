@@ -1,0 +1,48 @@
+{
+  "artifacts": [
+    {
+      "path": "data/observations.jsonl",
+      "sha256": "caceafbc830609a606c68275d06f2b77e1b8f929071cb5816de7f901ed2602b9"
+    },
+    {
+      "path": "protocol.json",
+      "sha256": "663e075d4c82d4669a403203754aff5258bb93b0388e0553c7201fe27a2c4175"
+    },
+    {
+      "path": "report-en.md",
+      "sha256": "f56e63df944074f3bf2d7ddfc30edf8bc3c8d0fdde04a1e92a187139bb3459b3"
+    },
+    {
+      "path": "report-fa.md",
+      "sha256": "2e5c566df2674dc0b9f71d279abb6f7df9fbb4b556f39526801b54231da801d6"
+    }
+  ],
+  "authors": [
+    {
+      "name": "TAVANA AI Research"
+    }
+  ],
+  "citation_type": "dataset",
+  "date": "2026-12-17",
+  "document_pairs": [
+    "report"
+  ],
+  "evidence": "E2",
+  "id": "TR-004",
+  "license_status": "not-granted",
+  "limitations_en": "Small development suite, one seed, model-specific sampling, no independent adjudication, no representative workload; language fidelity noted separately in source; no learning experiment. CPU model and total RAM not specified in these profiles. Aggregate effective token rates and latency are recorded observations, not matched throughput claims. No prompts, weights or raw responses are redistributed.",
+  "limitations_fa": "مجموعه توسعه کوچک، یک Seed، نمونه‌گیری متفاوت، بدون داوری مستقل یا بارکاری نماینده؛ رعایت زبان در منبع جداگانه بررسی شده است؛ آزمایش یادگیری انجام نشده. مدل CPU و کل RAM در پروفایل‌ها ثبت نشده‌اند. نرخ مؤثر توکن و زمان ثبت‌شده ادعای سرعت هم‌شرایط نیستند. پرسش، وزن یا پاسخ خام بازتوزیع نمی‌شود.",
+  "review_scope": "Agent desk review of exact pinned first-party aggregates and paired reports; owner review required, no independent expert validation.",
+  "rights_review": "PASS",
+  "schema_version": 1,
+  "scientific_review": "PASS",
+  "source_revision": "dfabb183fdc83b1eb5c49f1d10c374ea503c7bb2",
+  "status": "technical-report",
+  "summary_en": "MiniCPM5-1B passed 0/10 Persian and 8/10 English content checks; LFM2.5-1.2B-Thinking passed 2/10 and 9/10 respectively. These are exploratory development observations, not a model selection or a matched inference benchmark.",
+  "summary_fa": "MiniCPM5-1B در کنترل محتوایی فارسی صفر از ده و انگلیسی هشت از ده موفق بود؛ LFM2.5-1.2B-Thinking به‌ترتیب دو از ده و نه از ده. این مشاهدات اکتشافی توسعه هستند، نه انتخاب مدل یا بنچمارک هم‌شرایط استنتاج.",
+  "title_en": "MiniCPM and LFM bilingual development diagnostic",
+  "title_fa": "ارزیابی تشخیصی دوزبانه MiniCPM و LFM",
+  "translation_review": "PASS",
+  "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-004-minicpm-lfm-bilingual-diagnostic-v0.1",
+  "version": "0.1"
+}
