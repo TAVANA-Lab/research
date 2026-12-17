@@ -9,7 +9,7 @@ We investigated small-model capability and targeted adaptation without GPUs. Fou
 Can small CPU-hosted language models improve observed failures through limited parameter-efficient adaptation? How do direct recovery, rephrased-query performance, retention, and inference cost change? LoRA freezes base weights and adds trainable low-rank components [1]. Knowledge editing research distinguishes effectiveness, generalization and locality [2,3]. This work is a practical exploratory application, not a claim of a new editing algorithm.
 
 ## Experimental design
-Native BF16 model weights were loaded for FP32 computation. The baseline diagnostic used ten Persian and ten English questions; native/model-specific generation settings, a 16,384-token context budget, a 1,800-second per-item limit and warm-loaded inference. SAL-AI was CPU-only (50 vCPU Xeon Gold 6258R, 192 GiB RAM). Adaptation ran on a separate CPU-only VM (32 vCPU Xeon E5-2690 v3, 96 GiB RAM) with PyTorch 2.15.0+cpu, 16 threads, rank 8, alpha 16, all-linear LoRA, zero dropout, learning rate 2e-4, seed 42. Skill pilot LFM/MiniCPM: 24 examples, 2 epochs, accumulation 2, 24 steps. Granite skill pilot: 12 examples, 2 epochs, 12 steps, answer-only. Granite factual pilot: 12 answer-only examples, 3 epochs, 36 steps, greedy short-answer diagnostic (128 generated-token cap; 180 s per probe); two failed phrasings and at least two of three controls passing required admission. Exact answer normalization was used in the factual pilot; other scores include non-independent semantic assessment.
+Native BF16 model weights were loaded for FP32 computation. The baseline diagnostic used ten Persian and ten English questions; native/model-specific generation settings, a 16,384-token context budget, a 1,800-second per-item limit and warm-loaded inference. Compute-A was CPU-only (50 vCPU Xeon Gold 6258R, 192 GiB RAM). Adaptation ran on a separate CPU-only VM (32 vCPU Xeon E5-2690 v3, 96 GiB RAM) with PyTorch 2.15.0+cpu, 16 threads, rank 8, alpha 16, all-linear LoRA, zero dropout, learning rate 2e-4, seed 42. Skill pilot LFM/MiniCPM: 24 examples, 2 epochs, accumulation 2, 24 steps. Granite skill pilot: 12 examples, 2 epochs, 12 steps, answer-only. Granite factual pilot: 12 answer-only examples, 3 epochs, 36 steps, greedy short-answer diagnostic (128 generated-token cap; 180 s per probe); two failed phrasings and at least two of three controls passing required admission. Exact answer normalization was used in the factual pilot; other scores include non-independent semantic assessment.
 
 ## Baseline diagnostic
 | Model (native revision) | Persian | English | Total |
@@ -45,3 +45,10 @@ The accompanying dataset contains actual Granite factual baseline/post records a
 3. Editing Across Languages: A Survey of Multilingual Knowledge Editing (2025), https://aclanthology.org/2025.emnlp-main.803/
 4. Encyclopaedia Iranica, Hafez I and II: https://www.iranicaonline.org/articles/hafez-i/ and https://www.iranicaonline.org/articles/hafez-ii/
 5. RFC Editor: https://www.rfc-editor.org/rfc/rfc8484.html and https://www.rfc-editor.org/rfc/rfc8949.html
+
+
+## Privacy correction v0.1.1 / اصلاح محرمانگی نسخه ۰٫۱٫۱
+
+Only the internal host alias was replaced by a pseudonymous compute identifier. Observations, scoring, experimental conclusions and license status are unchanged. This is not a new experiment or a reproducibility qualification. The original v0.1 is withdrawn from active public distribution.
+
+فقط نام داخلی میزبان با شناسه مستعار جایگزین شد. مشاهدات، امتیازها، نتایج پژوهش و وضعیت مجوز تغییر نکرده‌اند. این اصلاح به معنی آزمایش جدید یا احراز بازتولیدپذیری نیست. نسخه اولیه از مسیر فعال انتشار عمومی خارج شده است.

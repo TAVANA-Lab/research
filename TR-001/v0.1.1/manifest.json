@@ -1,0 +1,55 @@
+{
+  "artifacts": [
+    {
+      "path": "dataset-card.md",
+      "sha256": "3fb0ec052015e27731d059f49facdc97789c6fb2c8692ed1ff64d4f17f5a508c"
+    },
+    {
+      "path": "report-en.md",
+      "sha256": "9558d35c29133db17fdd75f936feaa6d967730823db5ec08fc8cabc73c87a88b"
+    },
+    {
+      "path": "report-fa.md",
+      "sha256": "4467127519265cdd97fa2887278128f9af00d7f825aec900fc4e7a4bdbc7e46f"
+    },
+    {
+      "path": "data/adaptation.jsonl",
+      "sha256": "aecf2cb41f3d2664ede4566f7ee8ff351cf1e711561282f0c7b657188c933dfc"
+    },
+    {
+      "path": "data/baseline.jsonl",
+      "sha256": "bf8d6e2143e118e6934fd7da35dc72f85c30d6e5f338e2cff73e1966d1ebbea6"
+    },
+    {
+      "path": "data/post_adaptation.jsonl",
+      "sha256": "5d57515c0ef327be9199d77e88628a9273cff04a889869a7e8a4fdeebe49ad73"
+    },
+    {
+      "path": "protocol.json",
+      "sha256": "9334ae136503453c2184e8c54757b9f3f493a26f19a98b64fec67a009b232a15"
+    },
+    {
+      "path": "training-receipt.json",
+      "sha256": "53ca2e7a48e581f88120a001fd40dcbcc2a8c35e3bdfa42232f9ba90e46a549e"
+    }
+  ],
+  "authors": [
+    {
+      "name": "TAVANA AI Research"
+    }
+  ],
+  "date": "2026-12-16",
+  "evidence": "E2",
+  "id": "TR-001",
+  "license_status": "not-granted",
+  "limitations_en": "Exploratory, single seed, no independent replication; selected paraphrases not untouched evaluation.",
+  "limitations_fa": "مقدماتی، تک‌Seed، بدون تکرار مستقل؛ بازنویسی‌های انتخابی آزمون دست‌نخورده نیستند.",
+  "privacy_correction": "Host pseudonym and correction notice only; original scientific claims and observations unchanged.",
+  "schema_version": 1,
+  "source_revision": "989d1af35187cb7f4c0bdb556022512312f8f214",
+  "status": "pilot",
+  "title_en": "TAVANA TR-001: Granite Knowledge Acquisition Pilot",
+  "title_fa": "مطالعه مقدماتی یادگیری دانش Granite",
+  "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot-v0.1.1/tree/3455c3079c489fcd3c47021ed1ddc73c5e7a3dbf",
+  "version": "0.1.1"
+}
