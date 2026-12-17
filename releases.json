@@ -40,6 +40,26 @@
       "title_fa": "احراز صلاحیت محدود موتورهای آموزش روی CPU: PyTorch و QVAC",
       "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-002-cpu-training-runtime-qualification-v0.1",
       "version": "0.1"
+    },
+    {
+      "bundle_scope": "documentation",
+      "bundle_sha256": "ceb8377b6923e0ec2dffb6abd721ca77365bc6c04c17b7584eb612de92b15e1c",
+      "doi": null,
+      "evidence": "E2",
+      "github": "https://github.com/TAVANA-Lab/research/tree/1027450f47b4c0935090e8fb682c809af88f821b/TR-003/v0.1",
+      "github_release": "https://github.com/TAVANA-Lab/research/releases/tag/tr-003-v0.1",
+      "id": "TR-003",
+      "license_status": "not-granted",
+      "report_en": "https://huggingface.co/datasets/TAVANA-Lab/TR-003-granite-native-developer-probes-v0.1/blob/a7ad36fb0e7dc2493a0909a6ccca4c36fb401ba6/report-en.md",
+      "report_fa": "https://huggingface.co/datasets/TAVANA-Lab/TR-003-granite-native-developer-probes-v0.1/blob/a7ad36fb0e7dc2493a0909a6ccca4c36fb401ba6/report-fa.md",
+      "revision": "a7ad36fb0e7dc2493a0909a6ccca4c36fb401ba6",
+      "status": "technical-report",
+      "summary_en": "Four completed developer probes: one strict pass, three strict failures. Correct partial semantics are not rescored. No training or production acceptance.",
+      "summary_fa": "چهار آزمون توسعه‌دهنده تکمیل شد: یک موفقیت و سه شکست با معیار سخت‌گیرانه. درستی جزئی معنا موجب تغییر نمره نشده است. هیچ آموزش یا پذیرش عملیاتی انجام نشد.",
+      "title_en": "Granite native developer probes",
+      "title_fa": "آزمون‌های توسعه‌دهنده قابلیت‌های بومی Granite",
+      "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-003-granite-native-developer-probes-v0.1",
+      "version": "0.1"
     }
   ],
   "schema_version": 1
