@@ -60,6 +60,26 @@
       "title_fa": "آزمون‌های توسعه‌دهنده قابلیت‌های بومی Granite",
       "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-003-granite-native-developer-probes-v0.1",
       "version": "0.1"
+    },
+    {
+      "bundle_scope": "documentation",
+      "bundle_sha256": "147c204d137074d70274d38515cfd93c109c4fc11808d5581d80e8a577a345a2",
+      "doi": null,
+      "evidence": "E2",
+      "github": "https://github.com/TAVANA-Lab/research/tree/e5302a35e9db63934d607959d2ae83f4bb159dcc/TR-004/v0.1",
+      "github_release": "https://github.com/TAVANA-Lab/research/releases/tag/tr-004-v0.1",
+      "id": "TR-004",
+      "license_status": "not-granted",
+      "report_en": "https://huggingface.co/datasets/TAVANA-Lab/TR-004-minicpm-lfm-bilingual-diagnostic-v0.1/blob/48a3e1bb8be916854646379dc50dcba1139d991c/report-en.md",
+      "report_fa": "https://huggingface.co/datasets/TAVANA-Lab/TR-004-minicpm-lfm-bilingual-diagnostic-v0.1/blob/48a3e1bb8be916854646379dc50dcba1139d991c/report-fa.md",
+      "revision": "48a3e1bb8be916854646379dc50dcba1139d991c",
+      "status": "technical-report",
+      "summary_en": "MiniCPM5-1B passed 0/10 Persian and 8/10 English content checks; LFM2.5-1.2B-Thinking passed 2/10 and 9/10 respectively. These are exploratory development observations, not a model selection or a matched inference benchmark.",
+      "summary_fa": "MiniCPM5-1B در کنترل محتوایی فارسی صفر از ده و انگلیسی هشت از ده موفق بود؛ LFM2.5-1.2B-Thinking به‌ترتیب دو از ده و نه از ده. این مشاهدات اکتشافی توسعه هستند، نه انتخاب مدل یا بنچمارک هم‌شرایط استنتاج.",
+      "title_en": "MiniCPM and LFM bilingual development diagnostic",
+      "title_fa": "ارزیابی تشخیصی دوزبانه MiniCPM و LFM",
+      "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-004-minicpm-lfm-bilingual-diagnostic-v0.1",
+      "version": "0.1"
     }
   ],
   "schema_version": 1
