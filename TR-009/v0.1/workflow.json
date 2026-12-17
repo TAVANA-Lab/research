@@ -1,0 +1,17 @@
+{
+  "independent_reproduction": false,
+  "limitations": {
+    "environment": "Dated VM baseline not contemporaneous resource capture.",
+    "performance": "Single synthetic timing; training tokens, peak RAM and full workflow duration missing.",
+    "quality": "Both responses empty; no actual learning quality or retention established.",
+    "replication": "No new execution and no independent reproduction.",
+    "source_access": "Original receipts and runner code retained privately; hashes link public derivatives.",
+    "timestamps": "Receipt timestamps not exact per-step start/end.",
+    "training_runtime": "No complete immutable trainer dependency lock."
+  },
+  "new_experiment": false,
+  "observation_count": 9,
+  "production_qualified": false,
+  "real_model_training": false,
+  "schema": "tavana-workflow-retrospective/v1"
+}

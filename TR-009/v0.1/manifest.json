@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "path": "analysis-en.md",
+      "sha256": "903a8c40ac6b8116bc91da4d34015cee5d30f8a21c687d71f32c22ae78a95a54"
+    },
+    {
+      "path": "analysis-fa.md",
+      "sha256": "66ddb3fc4c4f09df8aaad60a91c2b3af8699babcf81ff9f91b29fbec01cbe038"
+    },
+    {
+      "path": "analyze.py",
+      "sha256": "e185b72b2d017f715b50eac1753cffe46a205684b2f9247db9680e9616601378"
+    },
+    {
+      "path": "configuration.json",
+      "sha256": "943b1ac3fd46e3b524bd6f6ef3ea40ef21ab81d06cea02127a2fcc7f9cfa9587"
+    },
+    {
+      "path": "environment.json",
+      "sha256": "e2ba401e9514b787f522a5f66e682529f7ec7ae3d8d8dadec44300b8a9a67063"
+    },
+    {
+      "path": "fixture.json",
+      "sha256": "debc644ab3dca29bc3b82032cf77df31da31eda0ffea3c9fde2ed99857a51a7f"
+    },
+    {
+      "path": "observations.jsonl",
+      "sha256": "12044bd13c3e8bcb1b0cf9e8cc41df9dc74e14941f4481f4cbdcb6e4877a39a8"
+    },
+    {
+      "path": "provenance.json",
+      "sha256": "4d95d20b0334cf4a5697cc626f98f6a1ebfc4f1b9297a8c04b7271eeaeac31a1"
+    },
+    {
+      "path": "report-en.md",
+      "sha256": "45f8b1917f356f3f9329b47f3dc35636fa475cb41e0b0af729da6950070f03f1"
+    },
+    {
+      "path": "report-fa.md",
+      "sha256": "6f4cff90d3a8be6a748d50603c50da00b45f92052f15c5957dab0abc86855ecc"
+    },
+    {
+      "path": "source-linkage.json",
+      "sha256": "5646b7f788844e3eb7399d9241902477b115b25e145f688bd445a4ab04c0a9a0"
+    },
+    {
+      "path": "workflow.json",
+      "sha256": "e6eb5165a7747545e51ee31eb058b9876671f976d2659bf4f2d8f97854a045de"
+    }
+  ],
+  "authors": [
+    {
+      "name": "TAVANA AI Research"
+    }
+  ],
+  "citation_type": "dataset",
+  "date": "2026-12-17",
+  "document_pairs": [
+    "report",
+    "analysis"
+  ],
+  "evidence": "E1",
+  "id": "TR-009",
+  "license_status": "not-granted",
+  "limitations_en": "E1 synthetic workflow evidence only. No real-model learning or production qualification, independent reproduction, complete per-step trainer dependency lock, peak RAM, effective training token count or end-to-end timing. Hardware is a dated infrastructure baseline rather than per-run measurement. Original records remain private. No vendor certification or extra reuse license.",
+  "limitations_fa": "صرفاً شواهد E1 گردش کار مصنوعی؛ نه یادگیری مدل واقعی، پذیرش تولید یا بازتولید مستقل. قفل کامل وابستگی Trainer هر مرحله، اوج RAM، تعداد توکن مؤثر آموزش و زمان کل احراز نشده‌اند. سخت‌افزار خط مبنای تاریخ‌دار است نه اندازه‌گیری هم‌زمان هر اجرا. منابع اصلی خصوصی‌اند. تأیید رسمی سازنده یا مجوز بازاستفاده اضافی وجود ندارد.",
+  "review_scope": "Desk review of first-party synthetic fixture and historical receipt derivatives; no independent scientific review or real model training.",
+  "rights_review": "PASS",
+  "schema_version": 1,
+  "scientific_contract": "tavana-workflow-retrospective/v1",
+  "scientific_review": "PASS",
+  "source_revision": "4a0c5857df98d7deddfe61571f32596762fdf8c0",
+  "status": "technical-report",
+  "summary_en": "Nine historical records, including failed attempts. A two-step LoRA fixture and two-target adapter binding succeeded; both inference outputs were empty. Dependency resolution of 106 packages was not installation or training.",
+  "summary_fa": "نه رکورد تاریخی شامل تلاش‌های ناموفق. اجرای LoRA دوگامی مصنوعی و اتصال Adapter میان دو Target موفق بود، اما هر دو پاسخ استنتاج خالی بودند. حل وابستگی ۱۰۶ بسته به معنی نصب یا آموزش نیست.",
+  "title_en": "CPU-only Granite.Build workflow: retrospective synthetic qualification",
+  "title_fa": "ارزیابی گذشته‌نگر گردش کار Granite.Build روی CPU با مدل مصنوعی",
+  "translation_review": "PASS",
+  "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-009-granite-build-workflow-retrospective-v0.1",
+  "version": "0.1"
+}
