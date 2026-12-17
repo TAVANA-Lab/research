@@ -1,0 +1,48 @@
+{
+  "artifacts": [
+    {
+      "path": "data/observations.jsonl",
+      "sha256": "4e7707704ec79276a61cf5427b7645066a57c8f1cf7aba4b0b0c42a067be6cb2"
+    },
+    {
+      "path": "protocol.json",
+      "sha256": "3fd5f28085600ca3f8bb0917252f612d3029efcb5f8d499048b7a73525a26108"
+    },
+    {
+      "path": "report-en.md",
+      "sha256": "1904ae0282cbfd7855cffa6c2914d9bee07ea8b0aa1e1c37f8e65ec1308cda75"
+    },
+    {
+      "path": "report-fa.md",
+      "sha256": "364bc7eee7686c3df31d543afecd457343ae797ef37a6b9d7d182fe242e866ca"
+    }
+  ],
+  "authors": [
+    {
+      "name": "TAVANA AI Research"
+    }
+  ],
+  "citation_type": "dataset",
+  "date": "2026-12-17",
+  "document_pairs": [
+    "report"
+  ],
+  "evidence": "E2",
+  "id": "TR-003",
+  "license_status": "not-granted",
+  "limitations_en": "Four development probes, no independent or sealed holdout, no workload representative quality estimate; no CPU model or total RAM stated; RSS is process peak and not per-case allocation. Raw prompts and model outputs omitted from this release. Results do not establish training runtime qualification.",
+  "limitations_fa": "چهار آزمون توسعه‌دهنده، بدون آزمون مستقل یا مجموعه مهروموم‌شده و فاقد تخمین کیفیت نماینده بارکاری. مدل CPU و کل RAM گزارش نشده؛ RSS اوج فرایند است نه تخصیص مستقل هر مورد. پرسش‌ها و خروجی خام در این انتشار نیستند. نتایج احراز صلاحیت موتور آموزش نیستند.",
+  "review_scope": "Agent desk review of exact pinned first-party aggregates and paired reports; owner review required, no independent expert validation.",
+  "rights_review": "PASS",
+  "schema_version": 1,
+  "scientific_review": "PASS",
+  "source_revision": "dfabb183fdc83b1eb5c49f1d10c374ea503c7bb2",
+  "status": "technical-report",
+  "summary_en": "Four completed developer probes: one strict pass, three strict failures. Correct partial semantics are not rescored. No training or production acceptance.",
+  "summary_fa": "چهار آزمون توسعه‌دهنده تکمیل شد: یک موفقیت و سه شکست با معیار سخت‌گیرانه. درستی جزئی معنا موجب تغییر نمره نشده است. هیچ آموزش یا پذیرش عملیاتی انجام نشد.",
+  "title_en": "Granite native developer probes",
+  "title_fa": "آزمون‌های توسعه‌دهنده قابلیت‌های بومی Granite",
+  "translation_review": "PASS",
+  "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-003-granite-native-developer-probes-v0.1",
+  "version": "0.1"
+}
