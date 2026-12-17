@@ -163,6 +163,27 @@
       "title_fa": "اثر Cache و NUMA بر استنتاج CPU: تحلیل گذشته‌نگر شواهد زوجی و پیکربندی",
       "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-008-cpu-cache-numa-retrospective-v0.1",
       "version": "0.1"
+    },
+    {
+      "bundle_scope": "documentation",
+      "bundle_sha256": "83f5593dbfc73571994606a164bcc032846dbead3c47654b0239413260ceae9e",
+      "doi": null,
+      "evidence": "E1",
+      "github": "https://github.com/TAVANA-Lab/research/tree/90d9d30a3e6694215e014be86095648ceb7e8914/TR-009/v0.1",
+      "github_release": "https://github.com/TAVANA-Lab/research/releases/tag/tr-009-v0.1",
+      "id": "TR-009",
+      "license_status": "not-granted",
+      "report_en": "https://huggingface.co/datasets/TAVANA-Lab/TR-009-granite-build-workflow-retrospective-v0.1/blob/326b4f26750870d8ca1acb391bba850eeea9a6b8/report-en.md",
+      "report_fa": "https://huggingface.co/datasets/TAVANA-Lab/TR-009-granite-build-workflow-retrospective-v0.1/blob/326b4f26750870d8ca1acb391bba850eeea9a6b8/report-fa.md",
+      "revision": "326b4f26750870d8ca1acb391bba850eeea9a6b8",
+      "scientific_contract": "tavana-workflow-retrospective/v1",
+      "status": "technical-report",
+      "summary_en": "Nine historical records, including failed attempts. A two-step LoRA fixture and two-target adapter binding succeeded; both inference outputs were empty. Dependency resolution of 106 packages was not installation or training.",
+      "summary_fa": "نه رکورد تاریخی شامل تلاش‌های ناموفق. اجرای LoRA دوگامی مصنوعی و اتصال Adapter میان دو Target موفق بود، اما هر دو پاسخ استنتاج خالی بودند. حل وابستگی ۱۰۶ بسته به معنی نصب یا آموزش نیست.",
+      "title_en": "CPU-only Granite.Build workflow: retrospective synthetic qualification",
+      "title_fa": "ارزیابی گذشته‌نگر گردش کار Granite.Build روی CPU با مدل مصنوعی",
+      "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-009-granite-build-workflow-retrospective-v0.1",
+      "version": "0.1"
     }
   ],
   "schema_version": 1
