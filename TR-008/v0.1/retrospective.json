@@ -1,0 +1,23 @@
+{
+  "configuration_artifact": "configuration.json",
+  "environment_artifact": "environment.json",
+  "independent_reproduction": false,
+  "limitations": {
+    "data_selection": "Recovered recorded samples only. No claim that every prior failed attempt was preserved. Warmups excluded from measured summaries; Compute-B contains six NUMA warmups, but the separate native baseline warmup is outside the recovered sample set.",
+    "environment": "Historical guest CPU/RAM/topology and recorded runtime build; complete dependency lock, power/storage and physical hypervisor topology unavailable.",
+    "model_identity": "Model artifact SHA-256 recorded; full tokenizer and runtime build provenance not established. No weights included.",
+    "replication": "No new model execution or independent reproduction; owner restricted work to existing evidence.",
+    "semantic_quality": "Fixed-token raw throughput workload tests protocol validity, not semantic correctness.",
+    "source_access": "Original experimental runners and unredacted source records retained privately; public numerical derivatives are hash-linked but not an independently accessible full source archive.",
+    "statistics": "Descriptive medians, ranges and sample standard deviations from three measured observations per group; no significance claim.",
+    "timestamps": "Exact per-request UTC timestamps not present in the selected original records; filesystem times are not run timestamps."
+  },
+  "measured_valid_count": 27,
+  "new_experiment": false,
+  "observation_count": 33,
+  "paired_cache": true,
+  "review": "SOURCE_LINKAGE_AND_NUMERICAL_DESK_REVIEW",
+  "schema": "tavana-retrospective/v1",
+  "semantic_correctness_measured": false,
+  "warmup_count": 6
+}
