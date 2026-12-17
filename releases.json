@@ -3,23 +3,24 @@
   "logo_version": "1.1",
   "releases": [
     {
-      "bundle_sha256": "7fb4b1432639abd74dd2e380d7db25c577ab863fe432a057cc1109b7032eaf50",
+      "bundle_sha256": "2d44e558c5a9778e273f7146a905e34702486a3514a481da1f3eae23d1df349d",
       "doi": null,
       "evidence": "E2",
-      "github": "https://github.com/TAVANA-Lab/research/tree/31b2fb69b5086edaa83ba4e91c5b1e112f2ec3c0/TR-001/v0.1",
-      "github_release": "https://github.com/TAVANA-Lab/research/releases/tag/tr-001-v0.1",
+      "github": "https://github.com/TAVANA-Lab/research/tree/f57813655edc5239a6e2d7f77ff1397319f4911d/TR-001/v0.1.1",
+      "github_release": "https://github.com/TAVANA-Lab/research/releases/tag/tr-001-v0.1.1",
       "id": "TR-001",
       "license_status": "not-granted",
-      "report_en": "https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot/blob/989d1af35187cb7f4c0bdb556022512312f8f214/TR-001-EN.md",
-      "report_fa": "https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot/blob/989d1af35187cb7f4c0bdb556022512312f8f214/TR-001-FA.md",
-      "revision": "989d1af35187cb7f4c0bdb556022512312f8f214",
+      "privacy_correction": "0.1.1; no new experiment",
+      "report_en": "https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot-v0.1.1/blob/3455c3079c489fcd3c47021ed1ddc73c5e7a3dbf/TR-001-EN.md",
+      "report_fa": "https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot-v0.1.1/blob/3455c3079c489fcd3c47021ed1ddc73c5e7a3dbf/TR-001-FA.md",
+      "revision": "3455c3079c489fcd3c47021ed1ddc73c5e7a3dbf",
       "status": "pilot",
       "summary_en": "Actual CPU-only factual adaptation observations; exploratory technical note, not peer-reviewed or independently replicated.",
       "summary_fa": "داده‌های اجرای واقعی یادگیری هدفمند دانش روی CPU؛ گزارش فنی مقدماتی، بدون داوری همتا و تکرار مستقل.",
       "title_en": "Granite Knowledge Acquisition Pilot",
       "title_fa": "مطالعه مقدماتی یادگیری دانش Granite",
-      "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot",
-      "version": "0.1"
+      "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot-v0.1.1",
+      "version": "0.1.1"
     },
     {
       "bundle_scope": "documentation",
