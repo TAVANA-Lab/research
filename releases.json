@@ -120,6 +120,27 @@
       "title_fa": "سرعت پاسخ‌گویی CPU و غربالگری قابلیت مدل‌ها",
       "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-006-cpu-response-performance-v0.1",
       "version": "0.1"
+    },
+    {
+      "bundle_scope": "documentation",
+      "bundle_sha256": "6bce7fb56f1d3ad3afc17a16f4b1de9ee4c8403d852bab3e37921228be2a64b4",
+      "doi": null,
+      "evidence": "E1",
+      "github": "https://github.com/TAVANA-Lab/research/tree/ef1028d0401174215765dfe52df09e7176059b72/TR-007/v0.1",
+      "github_release": "https://github.com/TAVANA-Lab/research/releases/tag/tr-007-v0.1",
+      "id": "TR-007",
+      "license_status": "not-granted",
+      "report_en": "https://huggingface.co/datasets/TAVANA-Lab/TR-007-cpu-inference-configuration-retrospective-v0.1/blob/2c131a12ea7bde46bb842d6c095d41c618f9a964/report-en.md",
+      "report_fa": "https://huggingface.co/datasets/TAVANA-Lab/TR-007-cpu-inference-configuration-retrospective-v0.1/blob/2c131a12ea7bde46bb842d6c095d41c618f9a964/report-fa.md",
+      "revision": "2c131a12ea7bde46bb842d6c095d41c618f9a964",
+      "scientific_contract": "tavana-retrospective/v1",
+      "status": "technical-report",
+      "summary_en": "Eleven configurations and 33 historical observations. Within V9, 16 generation threads with MTP off reduced median request wall time by 4.31% versus 20 threads; median decode 8.606 t/s, effective 4.712 t/s. No independent reproduction.",
+      "summary_fa": "یازده پیکربندی و ۳۳ مشاهده تاریخی. در موج V9، تنظیم ۱۶ رشته تولید و MTP خاموش نسبت به ۲۰ رشته، میانه زمان پاسخ را ۴٫۳۱ درصد کاهش داد؛ نرخ تولید ۸٫۶۰۶ و نرخ مؤثر ۴٫۷۱۲ توکن بر ثانیه. بازتولید مستقل انجام نشده است.",
+      "title_en": "CPU inference configuration: retrospective evidence from fixed-token experiments",
+      "title_fa": "اثر پیکربندی استنتاج CPU: تحلیل گذشته‌نگر شواهد آزمون توکن ثابت",
+      "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-007-cpu-inference-configuration-retrospective-v0.1",
+      "version": "0.1"
     }
   ],
   "schema_version": 1
