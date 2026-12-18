@@ -184,6 +184,27 @@
       "title_fa": "ارزیابی گذشته‌نگر گردش کار Granite.Build روی CPU با مدل مصنوعی",
       "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-009-granite-build-workflow-retrospective-v0.1",
       "version": "0.1"
+    },
+    {
+      "bundle_scope": "documentation",
+      "bundle_sha256": "84bb7eedafa9250ac64b6da42944940e2f0cd965803811f2b0aa498e4c95721e",
+      "doi": null,
+      "evidence": "E1",
+      "github": "https://github.com/TAVANA-Lab/research/tree/ca1e3a7732b900d8a70eee298c2caef85632a318/TR-010/v0.1",
+      "github_release": "https://github.com/TAVANA-Lab/research/releases/tag/tr-010-v0.1",
+      "id": "TR-010",
+      "license_status": "not-granted",
+      "report_en": "https://huggingface.co/datasets/TAVANA-Lab/TR-010-tokenizer-algorithm-vocabulary-retrospective-v0.1/blob/f9a5b79ee8721a51ec4d341e5db5a33126e91cef/report-en.md",
+      "report_fa": "https://huggingface.co/datasets/TAVANA-Lab/TR-010-tokenizer-algorithm-vocabulary-retrospective-v0.1/blob/f9a5b79ee8721a51ec4d341e5db5a33126e91cef/report-fa.md",
+      "revision": "f9a5b79ee8721a51ec4d341e5db5a33126e91cef",
+      "scientific_contract": "tavana-tokenizer-retrospective/v1",
+      "status": "technical-report",
+      "summary_en": "On a fixed 20-million-character corpus and 85 diagnostic records, 48K SentencePiece BPE used 2350 tokens (0.311878 tokens/character). Each 48K recipe passed 68 transport probes; 64K saved 20 additional tokens over 48K at 13.312M additional embedding parameters for width 832. The 48K artifact was reused, not retrained.",
+      "summary_fa": "روی پیکره ثابت ۲۰ میلیون کاراکتری و ۸۵ رکورد تشخیصی، SentencePiece BPE با واژگان ۴۸ هزار، ۲۳۵۰ توکن (۰٫۳۱۱۸۷۸ توکن بر کاراکتر) مصرف کرد. هر سه روش ۴۸ هزار در ۶۸ آزمون انتقال متن موفق بودند. واژگان ۶۴ هزار نسبت به ۴۸ هزار فقط ۲۰ توکن کمتر داشت، با ۱۳٫۳۱۲ میلیون پارامتر embedding بیشتر در عرض ۸۳۲. نمونه ۴۸ هزار همان نمونه قبلی است، نه آموزش مجدد.",
+      "title_en": "Tokenizer algorithm and vocabulary-size trade-offs: retrospective Tavana study",
+      "title_fa": "بررسی گذشته‌نگر الگوریتم و اندازه واژگان Tokenizer توانا",
+      "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-010-tokenizer-algorithm-vocabulary-retrospective-v0.1",
+      "version": "0.1"
     }
   ],
   "schema_version": 1
