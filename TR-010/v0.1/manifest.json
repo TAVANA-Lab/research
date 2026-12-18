@@ -1,0 +1,65 @@
+{
+  "artifacts": [
+    {
+      "path": "analyze.py",
+      "sha256": "1a12967946f31b5991af5010b9daf98471217f47b22642b9fd2a79fc3a80bb0e"
+    },
+    {
+      "path": "configuration.json",
+      "sha256": "4cdf1b29b34a307fd8f58fd0a6e3ce62e55cce3f801c22c13dcc46e39c3005ca"
+    },
+    {
+      "path": "environment.json",
+      "sha256": "a0543da3c48c3a1bbd50c3bb4f0a8647f30e9dee45bfa787b8be7fdd739be9d5"
+    },
+    {
+      "path": "observations.jsonl",
+      "sha256": "76fbb7f2548cf7dac9c21fcea61c963d66214e0bb0c874aff63755d3e3ff5efa"
+    },
+    {
+      "path": "provenance.json",
+      "sha256": "af27e638a6ee296ff084cea73027a0d3efcd379d6507c4da2b98180d4789ea99"
+    },
+    {
+      "path": "report-en.md",
+      "sha256": "f3347126fc9ac4c7bae9e8b985283b88b83297d4d37b6335fa102d3b6d3a6792"
+    },
+    {
+      "path": "report-fa.md",
+      "sha256": "ba69468a2e997e92e5094560beae5bc453fefa00df7c6c483688c2d7a8fdd708"
+    },
+    {
+      "path": "tokenizer-retrospective.json",
+      "sha256": "3b6bcca1c429ef9ef8db7ffcf13afd3dfec508eaca0e3e8bae3e2fd5b3732a8c"
+    }
+  ],
+  "authors": [
+    {
+      "name": "TAVANA AI Research"
+    }
+  ],
+  "citation_type": "dataset",
+  "date": "2026-12-17",
+  "document_pairs": [
+    "report"
+  ],
+  "evidence": "E1",
+  "id": "TR-010",
+  "license_status": "not-granted",
+  "limitations_en": "Historical aggregate E1 evidence only. No new training or independent reproduction. Exact CPU SKU, RAM, thread scheduling and complete per-run dependency lock unavailable in selected receipts. Original tokenizer binaries and corpus not found at recorded locations. No semantic quality, downstream capability or controlled hardware performance comparison. No corpus, diagnostic text or tokenizer artifacts distributed; no additional reuse license.",
+  "limitations_fa": "شواهد تجمیعی تاریخی E1؛ بدون آموزش مجدد یا بازتولید مستقل. مدل دقیق CPU، RAM، زمان‌بندی رشته‌ها و قفل کامل نرم‌افزار هر اجرا احراز نشده‌اند. فایل‌های اصلی Tokenizer و پیکره در مسیرهای ثبت‌شده یافت نشدند. کیفیت معنایی، قابلیت پایین‌دستی و مقایسه کنترل‌شده سرعت سخت‌افزار احراز نشده‌اند. پیکره، متن آزمون و فایل Tokenizer منتشر نمی‌شوند؛ مجوز بازاستفاده اضافی اعطا نشده است.",
+  "review_scope": "First-party aggregate derivatives and bilingual narrative only. No original corpus, diagnostic text, tokenizer binaries or independent scientific review.",
+  "rights_review": "PASS",
+  "schema_version": 1,
+  "scientific_contract": "tavana-tokenizer-retrospective/v1",
+  "scientific_review": "PASS",
+  "source_revision": "8bd683ccafde702f1414b18559f7f5abbf25b816",
+  "status": "technical-report",
+  "summary_en": "On a fixed 20-million-character corpus and 85 diagnostic records, 48K SentencePiece BPE used 2350 tokens (0.311878 tokens/character). Each 48K recipe passed 68 transport probes; 64K saved 20 additional tokens over 48K at 13.312M additional embedding parameters for width 832. The 48K artifact was reused, not retrained.",
+  "summary_fa": "روی پیکره ثابت ۲۰ میلیون کاراکتری و ۸۵ رکورد تشخیصی، SentencePiece BPE با واژگان ۴۸ هزار، ۲۳۵۰ توکن (۰٫۳۱۱۸۷۸ توکن بر کاراکتر) مصرف کرد. هر سه روش ۴۸ هزار در ۶۸ آزمون انتقال متن موفق بودند. واژگان ۶۴ هزار نسبت به ۴۸ هزار فقط ۲۰ توکن کمتر داشت، با ۱۳٫۳۱۲ میلیون پارامتر embedding بیشتر در عرض ۸۳۲. نمونه ۴۸ هزار همان نمونه قبلی است، نه آموزش مجدد.",
+  "title_en": "Tokenizer algorithm and vocabulary-size trade-offs: retrospective Tavana study",
+  "title_fa": "بررسی گذشته‌نگر الگوریتم و اندازه واژگان Tokenizer توانا",
+  "translation_review": "PASS",
+  "url": "https://huggingface.co/datasets/TAVANA-Lab/TR-010-tokenizer-algorithm-vocabulary-retrospective-v0.1",
+  "version": "0.1"
+}

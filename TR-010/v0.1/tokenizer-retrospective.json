@@ -1,0 +1,11 @@
+{
+  "distinct_artifacts": 5,
+  "independent_reproduction": false,
+  "new_experiment": false,
+  "observation_count": 6,
+  "raw_corpus_distributed": false,
+  "schema": "tavana-tokenizer-retrospective/v1",
+  "scope": "Historical aggregate verification only. No per-record token counts or new tokenization, corpus or tokenizer redistribution, hardware comparison or model quality claims.",
+  "semantic_quality_measured": false,
+  "tokenizer_artifacts_distributed": false
+}
